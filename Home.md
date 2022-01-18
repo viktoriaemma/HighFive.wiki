@@ -3,7 +3,7 @@ Welcome to the HighFive wiki!
 # Teymi 
 | Teymi        | Nafn                           | Netfang      | Discord            |
 | ------------ | ------------------------------ | ------------ | ------------------ |
-| **High5Fly**  🛩🌍🪐   |                                |              |                    |
+| **High5Fly**  🛩🌍🪐   |   "High Five, Let's Fly!"                             |              |                    |
 | 🛩5F          | Árni Þór Sörensen              | ats30@hi.is  | Selph#1437         |
 | 🛩5F          | Gylfi Guðjohnsen               | gyg12@hi.is  | MasterBuilder#1088 |
 | 🛩5F          | Herbert Vilhjálmsson           | hev12@hi.is  | Serdir#9479        |
